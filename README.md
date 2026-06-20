@@ -8,6 +8,6 @@ A simple Python greeter.
 python greet.py Alice
 ```
 
-## Requirments
+## Requirements
 
 - Python 3.8+
